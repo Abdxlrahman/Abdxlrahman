@@ -10,7 +10,7 @@
 
 
 ## Computer Science Engineering Student 
-IoT & Mobile Development
+
 
 **Bridging the gap between hardware and software through intelligent, real-world IoT solutions.**
 
