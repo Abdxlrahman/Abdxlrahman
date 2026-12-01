@@ -2,7 +2,10 @@
 <div align="center">
 
 <!-- This is your custom banner -->
-![Abdul Rahman Banner](file:///C:/Users/abdxl/.gemini/antigravity/brain/7660ab59-79cb-4b57-be6b-f6dec0af0787/abdul_rahman_github_banner_1777679283551.png)
+
+<p align="center">
+  <img src="./github-banner.png" alt="Abdul Rahman GitHub Banner" width="100%" />
+</p>
 
 ## Computer Science Engineering Student 
 IoT & Mobile Development
