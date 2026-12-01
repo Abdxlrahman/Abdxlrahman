@@ -1,11 +1,12 @@
+
 ## Hi there, I'm Abdul Rahman 👋
 <div align="center">
 
-<!-- This is your custom banner -->
-
+<!-- Custom GitHub Banner -->
 <p align="center">
   <img src="./github-banner.png" alt="Abdul Rahman GitHub Banner" width="100%" />
 </p>
+</div>
 
 ## Computer Science Engineering Student 
 IoT & Mobile Development
