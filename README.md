@@ -3,9 +3,11 @@
 <div align="center">
 
 <!-- Custom GitHub Banner -->
+
 <p align="center">
-  <img src="./github-banner.png" alt="Abdul Rahman GitHub Banner" width="100%" />
+  <img src="./Abdul%20Rahman%20Engineering%20Portfolio%20Banner.png" alt="Abdul Rahman Engineering Portfolio Banner" width="100%" />
 </p>
+
 
 ## Computer Science Engineering Student 
 IoT & Mobile Development
